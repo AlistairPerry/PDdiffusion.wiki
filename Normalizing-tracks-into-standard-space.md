@@ -26,7 +26,7 @@
 
 ### Diffusion to anatomical
 
-`warpinit brainFS.nii brainFS-[].nii -nthreads 1 -force`
+`warpinit brainFSbet.nii brainFS-[].nii -nthreads 1 -force`
 
 `mrtransform brainFS-[].nii -linear diff2FSMR.mat tck2brainFS.mif -nthreads 1 -force`
 
